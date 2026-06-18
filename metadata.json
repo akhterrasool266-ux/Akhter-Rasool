@@ -1,0 +1,6 @@
+{
+  "name": "My Mirror",
+  "description": "An interactive AI-powered virtual try-on fitting room where shopping meets style. Try on clothes, jewelry, and shoes with smart fit analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
